@@ -10,7 +10,9 @@ How much does a soft finger pad change a grasp? At the same joint angles, a pad 
 | **1,152 → 48 GPU-hours (−95.8%)** | Estimated compute per development cycle after changing the collection budget and curriculum |
 | **96 → 256 environments per GPU (2.67×)** | Parallel capacity test with deformable pads |
 
-![Simulated R1 Pro manipulating tableware with Wuji Hand 2](media/trial.gif)
+[![Simulated R1 Pro manipulating tableware with Wuji Hand 2](media/trial.gif)](media/trial.mp4)
+
+[Watch the simulation clip (MP4)](media/trial.mp4)
 
 ## From a physical hand to a deformable contact model
 
